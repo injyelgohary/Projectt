@@ -1,0 +1,204 @@
+body {
+    background-color: rgb(240, 240, 240);
+    color: rgb(25, 133, 221);
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.5;
+
+}
+header{
+    background-color: rgb(255, 255, 255);
+    color: rgb(250, 250, 250);
+    /* box-shadow: 0 6px 18px rgb(255, 255, 255); */
+    ;
+    padding: 20px;
+    text-align: center;
+}
+.logo{
+    color: rgb(25, 133, 221);
+    font-size:30px ;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 
+    0 0 10px rgba(255, 255, 255, 0.945);
+    0 0 20px rgba(255, 105, 180,0.5);
+    0 0 30px rgba(255, 105, 180,0.3);
+}
+.card{
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 20px;
+    border: 2px solid mistyrose;
+    transition: 0.5s;
+    backdrop-filter: blur(15px);
+}
+.card:hover:hover{
+    transform: translateY(-11px);
+    background-color: snow;
+    border-color: rgb(250, 237, 243);
+    box-shadow: 0 10px 20px rgb(255, 255, 255);
+}
+.main-btn:hover{
+    background-color: rgb(250, 241, 245);
+    color: rgb(255, 255, 255);
+    padding: 10px 20px ;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.5s;
+}
+footer{
+    background-color: rgb(255, 250, 250);
+    color: rgb(25, 133, 221);
+    text-align: center;
+    padding: 20px;
+    border-top: 1px soild rgb(240, 230, 232) ;
+}
+.sss{
+    background-color: rgb(5, 0, 0);
+    color:rgb(25, 133, 221);
+    text-align: center;
+    display: flex;
+    height: 100vh;
+    padding-top: 90px;
+    
+}
+.hero-content{
+    text-align: center;
+}
+.hero p{
+    font-size: 1.1rem;
+    
+}
+nav a {
+    color: rgb(25, 133, 221);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.5s;
+}
+nav a:hover{
+    color: rgb(25, 133, 221);
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+
+}
+h1{
+    text-shadow: 
+    0 0 10px rgba(2, 1, 41, 0.7);
+    0 0 20px rgba(255, 105, 180,0.5);
+    0 0 30px rgba(255, 105, 180,0.3);
+}
+main {
+    background-color: #ffffff;
+    border-radius: 30px;
+    border: 1 px solid rgba(255, 105, 180,0.2);
+    box-shadow: 0 0 30px rgba(255, 105, 180,0.1);
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+.nav-btn{
+    display: block;
+    text-decoration: none;
+    padding: 10px 25px;
+    margin: 5px;
+    border-radius:50px ;
+    font-weight: bold;
+    transition: 0.5s;
+    background-color: #000000;
+    color:rgb(25, 133, 221);
+    box-shadow: 0 6px 20px rgb(255, 255, 255);
+}
+
+.main-btn:hover{
+    transform: scale(1.06);
+    box-shadow: 0 6px 15px;
+}
+.button{
+    box-shadow: 0 8px 32px 0 rgb(31, 38, 135, 0.15);
+}
+.nav-link.card:hover:hover{
+    color: #00d4ff;
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+table{ 
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: rgb(255,255,255,0.05);
+    backdrop-filter: blur(30px);
+    border-radius: 20px;
+    overflow: hidden;
+    color: rgb(25, 133, 221);
+    background-color: black;
+    transition: 0.5s;
+}
+table th td {
+    border: 2px soild #00d4ff;
+}
+th td {
+    padding: 15px;
+    text-align: center;
+}
+.table-wrapper{
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid (rgb(255,255,255,0.2));
+}
+.form-container{
+    background-color: black;
+    backdrop-filter: blur(15px);
+    padding: 20px;
+    border-radius: 15px;
+    width: 400px;
+    margin: 50px auto;
+    color:rgb(25, 133, 221);
+    border: 1px solid rgb(255, 255, 255, 0.2);
+    text-align: center;
+}
+.aaa{
+    margin-bottom: 15px;
+    text-align: left;
+}
+.aaa label{
+    display: block;
+    font-size: 0.9em;
+}
+.btn-submit{
+    background-color: #ffffff;
+    width: 100%;
+    padding: 15px;
+    color: rgb(25, 133, 221);
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.bbb{
+    padding: 20px;
+    margin: 20px;
+    background-color: #000000;
+}
+    
+.ddd{
+    background-color: #000000;
+    color: rgb(25, 133, 221);
+    font-family: cursive;
+    
+}
+.eee{
+    background-color: #000000;
+    padding: 12px;
+    border-radius: 12px;
+    color: rgb(25, 133, 221);
+    text-align: center;
+    font-weight: bold;
+    font-family: cursive;
+
+}
